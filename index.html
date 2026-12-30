@@ -1,482 +1,278 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8fafc">
-  <meta name="description" content="Megharaj G Mogaveer is a Senior SDET with 10+ years of experience across banking, insurance, payments, enterprise automation, and AI-driven quality engineering.">
-  <link rel="canonical" href="https://meghxraj.github.io/">
+  <meta name="theme-color" content="#f4f3ed">
+  <meta name="description" content="Megharaj G Mogaveer, Senior SDET in Bengaluru. Enterprise quality engineering, automation architecture, MCP integrations, LLM evaluation and AI safety.">
+  <meta property="og:title" content="Megharaj G Mogaveer — Senior SDET &amp; Quality Engineer">
+  <meta property="og:description" content="A decade of building automation, validating complex enterprise systems and working on reliable AI developer tooling.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://meghxraj.github.io/">
-  <meta property="og:title" content="Megharaj G Mogaveer | Senior SDET">
-  <meta property="og:description" content="10+ years of experience across banking, insurance, payments, enterprise automation, and AI-driven quality engineering.">
-  <title>Megharaj G Mogaveer | Senior SDET</title>
+  <title>Megharaj G Mogaveer — Senior SDET &amp; Quality Engineer</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261027-24">
-  <script>
-    try {
-      const savedTheme = localStorage.getItem("portfolio-theme");
-      if (savedTheme === "light" || savedTheme === "dark") {
-        document.documentElement.dataset.theme = savedTheme;
-        document.querySelector('meta[name="theme-color"]').content = savedTheme === "light" ? "#f8fafc" : "#080b1d";
-      }
-    } catch (_) {}
-  </script>
+  <link rel="stylesheet" href="styles.css">
+  
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <canvas class="topo-canvas" id="topo-canvas" aria-hidden="true"></canvas>
-
   <header class="site-header">
-    <nav class="nav-shell page-shell" aria-label="Main navigation">
-      <a class="brand" href="#top" aria-label="Megharaj G Mogaveer, home">
-        <span class="brand-mark" aria-hidden="true">MG</span>
-        <span class="brand-name">Megharaj G Mogaveer</span>
-      </a>
-      <div class="nav-links" id="primary-navigation">
-        <a href="#overview">Overview</a>
-        <a href="#work">Selected work</a>
-        <a href="#experience">Experience</a>
-        <a href="#credentials">Credentials</a>
-        <a href="#contact">Contact</a>
+    <div class="header-inner wrap">
+      <a class="wordmark" href="#top" aria-label="Megharaj G Mogaveer home"><span class="monogram">M<span>.</span></span><span>Megharaj G Mogaveer</span></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#work">Work</a><a href="#experience">Experience</a><a href="#expertise">Expertise</a><a href="#about">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle color theme" aria-pressed="false"><span class="theme-icon" aria-hidden="true">◐</span></button>
+        <a class="header-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation"><span></span><span></span></button>
       </div>
-      <div class="nav-actions">
-        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
-          <span class="menu-toggle-icon" aria-hidden="true"></span>
-        </button>
-        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="true">
-          <span class="theme-symbol" aria-hidden="true">☾</span>
-        </button>
-        <a class="resume-link" href="assets/MegharajGMogaveer.pdf" download>Resume <span aria-hidden="true">↓</span></a>
-      </div>
+    </div>
+    <nav class="mobile-nav wrap" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#expertise">Expertise</a><a href="#about">About</a><a href="#contact">Contact</a>
     </nav>
   </header>
-
-  <main class="page-shell main-shell" id="main">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <p class="hero-kicker"><span class="status-dot" aria-hidden="true"></span> SENIOR SDET <span class="kicker-separator">/</span> VISA <span class="kicker-separator">/</span> BENGALURU, INDIA</p>
-      <h1 id="hero-title">Quality engineering<br>for <span class="gradient-text">resilient, scalable enterprise systems.</span></h1>
-      <p class="hero-lead">Senior SDET with 10+ years across banking, insurance, and payments. I build scalable automation and AI-powered testing workflows, including MCP integrations and agentic tools for test generation, failure analysis, and root-cause investigation.</p>
-      <div class="hero-actions">
-        <a class="action action-primary" href="mailto:megharajmogaveer@gmail.com">Get in touch</a>
-        <a class="action action-secondary" href="https://www.linkedin.com/in/megharajgm/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a class="action action-secondary" href="https://github.com/meghxraj" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a class="action action-secondary" href="#work">View selected work <span aria-hidden="true">↓</span></a>
-      </div>
-      <div class="hero-footline"><span>10+ years of experience</span><span class="footline-dot" aria-hidden="true"></span><span>Automation · API quality · AI-driven testing</span></div>
-    </section>
-
-    <section class="content-section" id="overview" aria-labelledby="overview-title">
-      <div class="section-heading">
-        <div><p class="section-index">01 <span>//</span> ENGINEERING SIGNAL</p><h2 id="overview-title">Outcomes at a glance.</h2></div>
-        <p class="section-aside">Representative project outcomes across AI-assisted QA, automation, and service testing.</p>
-      </div>
-      <div class="bento-grid overview-grid">
-        <article class="bento-card signal-card" aria-label="Selected engineering outcomes">
-          <div class="card-heading"><span class="card-label">QUANTIFIED IMPACT</span><svg class="card-label-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
-          <div class="metrics-grid">
-            <div class="metric-item"><span class="metric-prefix">UP TO · MANUAL EFFORT</span><strong>80<span>%</span></strong><p>less manual testing effort through AI-assisted test management workflows</p></div>
-            <div class="metric-item"><span class="metric-prefix">EXECUTION SPEED</span><strong>60<span>%</span></strong><p>faster API test execution through Cucumber and Rest Assured automation</p></div>
-            <div class="metric-item"><span class="metric-prefix">REGRESSION</span><strong>500<span>+</span></strong><p>functional and regression cases automated, with about a 90% observed pass rate</p></div>
-            <div class="metric-item"><span class="metric-prefix">SERVICE COVERAGE</span><strong>70<span>%</span></strong><p>higher service test coverage through REST and SOAP validation</p></div>
-          </div>
-        </article>
-
-        <article class="bento-card specialty-card">
-          <div class="card-heading"><span class="card-label">FOCUS AREAS</span><svg class="card-label-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg></div>
-          <ul class="specialty-list">
-            <li><span class="specialty-icon" aria-hidden="true">01</span><span><strong>AI-assisted quality engineering</strong><small>MCP integrations · agentic workflows · test design and analysis</small></span></li>
-            <li><span class="specialty-icon" aria-hidden="true">02</span><span><strong>Automation architecture</strong><small>Reusable UI · API · batch · service frameworks</small></span></li>
-            <li><span class="specialty-icon" aria-hidden="true">03</span><span><strong>API and integration quality</strong><small>REST · SOAP · GraphQL · distributed workflows</small></span></li>
-            <li><span class="specialty-icon" aria-hidden="true">04</span><span><strong>Performance and secure delivery</strong><small>Load · accessibility · security validation</small></span></li>
-            <li><span class="specialty-icon" aria-hidden="true">05</span><span><strong>Release strategy and governance</strong><small>Risk-based planning · sign-off · defect follow-through</small></span></li>
-          </ul>
-        </article>
-
-        <article class="bento-card toolkit-card">
-          <div class="card-heading"><span class="card-label">TECHNICAL TOOLKIT</span><svg class="card-label-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a5 5 0 0 0-6.4 6.4L3.5 17.5a2.1 2.1 0 0 0 3 3l4.8-4.8a5 5 0 0 0 6.4-6.4L14.5 12.5l-3-3 3.2-3.2Z"/></svg></div>
-          <div class="toolkit-grid">
-            <div class="toolkit-group"><h3>AI & agentic quality</h3><ul class="toolkit-skills"><li>MCP server integrations</li><li>LangChain</li><li>LLM-assisted testing</li><li>AI test scenario generation</li><li>Agentic workflows</li><li>Prompt engineering</li><li>Failure analysis</li></ul></div>
-            <div class="toolkit-group"><h3>Test automation</h3><ul class="toolkit-skills"><li>Playwright</li><li>WebdriverIO</li><li>Selenium WebDriver</li><li>TestNG</li><li>Cucumber / BDD</li><li>Framework architecture</li><li>Page Object Model</li></ul></div>
-            <div class="toolkit-group"><h3>API & service quality</h3><ul class="toolkit-skills"><li>REST API</li><li>SOAP API</li><li>GraphQL</li><li>Integration testing</li><li>Enterprise workflows</li><li>Supertest</li><li>Rest Assured</li><li>Postman</li><li>SoapUI</li></ul></div>
-            <div class="toolkit-group"><h3>Quality, performance & reliability</h3><ul class="toolkit-skills"><li>Test strategy</li><li>Regression testing</li><li>Exploratory testing</li><li>Accessibility testing</li><li>Gatling</li><li>Load testing</li><li>Lighthouse</li><li>axe-core</li><li>Checkmarx</li><li>Nexus IQ</li><li>Black Duck</li><li>SSDLC</li><li>Allure reporting</li><li>Release validation</li></ul></div>
-            <div class="toolkit-group"><h3>Languages, build & CI/CD</h3><ul class="toolkit-skills"><li>Java</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>Bash / shell</li><li>Maven</li><li>Jenkins CI/CD</li><li>Docker</li><li>Kubernetes</li><li>Git / GitHub</li><li>Agile / Scrum</li><li>YAML / JSON</li></ul></div>
-            <div class="toolkit-group"><h3>Data & earlier platforms</h3><ul class="toolkit-skills"><li>MySQL</li><li>Excel VBA</li><li>Perfecto Mobile</li><li>UFT / QTP</li><li>ALM</li><li>VersionOne</li><li>JUnit</li><li>Groovy</li></ul></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="content-section" id="work" aria-labelledby="work-title">
-      <div class="section-heading">
-        <div><p class="section-index">02 <span>//</span> SELECTED WORK</p><h2 id="work-title">The work behind the outcomes.</h2></div>
-        <p class="section-aside">Examples across AI-assisted QA, automation, service quality, and banking systems.</p>
-      </div>
-      <div class="bento-grid work-grid">
-        <article class="bento-card work-card">
-          <div class="work-card-head"><span class="work-category">AI-ASSISTED QUALITY ENGINEERING</span><span class="work-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="3" r="2"/><circle cx="6" cy="21" r="2"/><circle cx="18" cy="6" r="2"/><path d="M6 5v14M18 8a3 3 0 0 1-3 3H9a3 3 0 0 0-3 3"/></svg></span></div>
-          <h3>Build AI workflows into testing and onboarding.</h3>
-          <p>Developed a Zephyr and Jira MCP server with 15+ functions for test discovery, case and cycle setup, execution updates, reporting, and traceability. Built TypeScript and LangChain workflows for client onboarding and dynamic Form.io forms, and used LLM-assisted test generation and failure analysis to surface gaps and support root-cause investigation.</p>
-          <div class="work-callout"><span>MEASURED OUTCOME</span><strong>Up to 80% less manual testing effort</strong></div>
-          <div class="tag-row work-tags"><span>MCP</span><span>Jira</span><span>LangChain</span><span>Form.io</span></div>
-        </article>
-
-        <article class="bento-card work-card">
-          <div class="work-card-head"><span class="work-category">API & UI AUTOMATION</span><span class="work-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></svg></span></div>
-          <h3>Scale automation across delivery layers.</h3>
-          <p>Built a modular Java 17 API framework for five HTTP methods, eight data domains, and six QA and certification environments. Expanded Playwright coverage of profile and schema workflows to 55 tests, with Jenkins and Allure reporting. Built a WebdriverIO and Supertest end-to-end framework from scratch for UI, batch, and API flows, led Selenium-to-Playwright modernization, and added Gatling performance checks.</p>
-          <div class="work-callout"><span>API FRAMEWORK COVERAGE</span><strong>5 methods · 8 data domains · 6 environments</strong></div>
-          <div class="tag-row work-tags"><span>Java 17</span><span>Playwright</span><span>WebdriverIO</span><span>Supertest</span><span>Gatling</span></div>
-        </article>
-
-        <article class="bento-card work-card">
-          <div class="work-card-head"><span class="work-category">SERVICE ASSURANCE</span><span class="work-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></span></div>
-          <h3>Make service changes easier to verify.</h3>
-          <p>Developed a Cucumber and Rest Assured API framework, automated REST/SOAP service orchestration with SoapUI, and built a comparison utility for pre-production data and replacement services. Allure reports made execution results and differences easier to review.</p>
-          <div class="work-callout"><span>SERVICE ORCHESTRATION</span><strong>Up to 40% less manual execution</strong></div>
-          <div class="tag-row work-tags"><span>Cucumber</span><span>Rest Assured</span><span>SoapUI</span><span>Allure</span></div>
-        </article>
-
-        <article class="bento-card work-card">
-          <div class="work-card-head"><span class="work-category">BANKING REGRESSION</span><span class="work-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7M4 10h16M5 10v8m4-8v8m6-8v8m4-8v8M3 21h18M4 18h16"/></svg></span></div>
-          <h3>Build regression depth around compliance workflows.</h3>
-          <p>Built Java and Selenium regression scripts for Financial Crime and Compliance applications, covering 100+ scenarios with at least 40% automation. Started portfolio SLA-compliance checks and created VBA tools for test-data processing and reporting.</p>
-          <div class="work-callout"><span>FOUNDATION</span><strong>One-Touch automation · portfolio SLA checks</strong></div>
-          <div class="tag-row work-tags"><span>FCCT</span><span>Java</span><span>Selenium</span><span>Excel VBA</span></div>
-        </article>
-      </div>
-
-      <div class="approach-panel bento-card">
-        <div class="approach-heading">
-          <div><p class="section-index">HOW I APPROACH QUALITY</p><h3>Make feedback risk-based, fast, and safe to act on.</h3></div>
+  <main id="main">
+    <section class="hero wrap" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow location"><span></span>Bengaluru, India · Currently at Visa</p>
+        <h1 id="hero-title">Megharaj G Mogaveer<span class="accent">.</span></h1>
+        <h2 class="hero-statement">Quality engineering,<br>with a <em>builder's mindset.</em></h2>
+        <p class="hero-intro">Senior SDET with 10+ years of experience building automation frameworks, testing complex systems and making quality a practical part of software delivery.</p>
+        <p class="hero-detail">My work now also includes AI-enabled developer tools, MCP integrations, LLM evaluation and guardrails — a natural extension of the systems I've been building and validating throughout my career.</p>
+        <div class="hero-ctas">
+          <a class="button primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#experience">Career journey <span aria-hidden="true">↘</span></a>
         </div>
-        <div class="approach-grid">
-          <article class="approach-step"><span>01</span><h4>Start with risk</h4><p>Map user intent, critical workflows, data boundaries, and likely failure impact before choosing coverage.</p></article>
-          <article class="approach-step"><span>02</span><h4>Choose the right layer</h4><p>Use API and contract checks for fast feedback, UI tests for critical journeys, and focused batch, service, accessibility, and performance coverage.</p></article>
-          <article class="approach-step"><span>03</span><h4>Use AI with guardrails</h4><p>Apply AI to draft tests, explore data, and summarize failures. Review outputs and keep assertions and release thresholds deterministic.</p></article>
-          <article class="approach-step"><span>04</span><h4>Close the delivery loop</h4><p>Connect checks to CI/CD, publish actionable reports, surface release risks, and use production feedback to improve coverage.</p></article>
+      </div>
+      <aside class="hero-panel" aria-label="Career highlights">
+        <div class="panel-head"><span>Career highlights</span><span class="panel-dot"></span></div>
+        <div class="hero-metric first-metric"><strong>10<span>+</span></strong><div><b>Years in quality engineering</b><small>Banking → insurance → payments &amp; AI</small></div></div>
+        <div class="hero-metric"><strong>15<span>+</span></strong><div><b>MCP automation functions</b><small>Jira &amp; Zephyr integration at Visa</small></div></div>
+        <div class="hero-metric"><strong>60<span>%</span></strong><div><b>Less API test execution time</b><small>BDD framework at Allstate</small></div></div>
+        <div class="hero-metric career-total"><strong>1,000<span>+</span></strong><div><b>Test scenarios automated</b><small>Across UI, API, integration &amp; E2E workflows</small></div></div>
+        <div class="panel-foot">Automation architecture · Applied AI quality · Enterprise systems</div>
+      </aside>
+    </section>
+
+    <section class="now-section" aria-labelledby="now-title">
+      <div class="wrap now-layout">
+        <div><p class="eyebrow">My current focus</p><h2 id="now-title">Evaluating and testing <em>AI systems.</em></h2></div>
+        <div class="now-text">
+          <p>At Visa, I'm working on enterprise AI developer tooling, including building, hosting and stabilising an LLM evaluation framework with DeepEval. The challenge is going beyond whether software runs to whether an AI system behaves reliably across different inputs and situations.</p>
+          <div class="now-topics"><span>LLM evaluations</span><span>RAG &amp; chatbot testing</span><span>Guardrails &amp; jailbreak testing</span><span>MCP &amp; agentic workflows</span></div>
         </div>
       </div>
     </section>
 
-    <section class="content-section" id="experience" aria-labelledby="experience-title">
-      <div class="section-heading">
-        <div><p class="section-index">03 <span>//</span> CAREER TRAJECTORY</p><h2 id="experience-title">10+ years in banking, insurance, and payments.</h2></div>
-        <p class="section-aside">Banking · insurance · payments · AI-assisted testing.</p>
+    <section class="wrap section-block" id="work" aria-labelledby="work-title">
+      <div class="section-header"><div><p class="eyebrow">Selected work</p><h2 id="work-title">Problems I've worked on, <em>and how.</em></h2></div><p>From building tools used in quality workflows to validating AI behaviour and modernising enterprise test infrastructure.</p></div>
+
+      <article class="feature-case">
+        <div class="case-copy">
+          <p class="case-context">Visa · AI evaluation &amp; safety</p>
+          <h3>Making LLM evaluation repeatable</h3>
+          <p>Unlike conventional automation, an LLM can return different answers to the same question. A single successful response isn't enough to establish confidence in an AI system.</p>
+          <h4>My contribution</h4>
+          <p>Working on building, hosting and stabilising a DeepEval-based framework to run and review LLM evaluations. I've also tested RAG-based applications and chatbots for response quality, retrieval relevance, guardrail behaviour and jailbreak scenarios.</p>
+          <ul class="tags"><li>DeepEval</li><li>LLM evaluation</li><li>RAG</li><li>Guardrails</li></ul>
+        </div>
+        <div class="case-visual">
+          <p class="visual-label">Evaluation workflow · conceptual</p>
+          <div class="flow-stack" aria-label="Conceptual evaluation workflow">
+            <div class="flow-step"><span class="step-icon">↳</span><span><b>Test input</b><small>Question and context</small></span></div>
+            <div class="flow-connector"></div>
+            <div class="flow-step"><span class="step-icon">◇</span><span><b>System response</b><small>Retrieval and generation</small></span></div>
+            <div class="flow-connector"></div>
+            <div class="flow-step flow-final"><span class="step-icon">✓</span><span><b>Evaluate behaviour</b><small>Quality · relevance · safety</small></span></div>
+          </div>
+          <p class="visual-caption">A simplified view of the evaluation problem, not an internal architecture diagram.</p>
+        </div>
+      </article>
+
+      <div class="case-grid">
+        <article class="case-card">
+          <p class="case-context">Visa · MCP integration</p>
+          <div class="case-stat"><strong>15+</strong><span>automation functions</span></div>
+          <h3>Bringing AI into test management</h3>
+          <p>Test management often requires people to move between requirements, test cases, execution status and reports. I designed and developed an MCP integration connecting Jira and Zephyr, allowing supported operations to be invoked through natural-language workflows.</p>
+          <p class="case-result"><b>What it enables:</b> test creation, test-cycle management, execution updates, reporting and traceability.</p>
+          <ul class="tags"><li>MCP</li><li>Jira</li><li>Zephyr</li><li>Agentic workflows</li></ul>
+        </article>
+        <article class="case-card">
+          <p class="case-context">Visa · Developer workflow automation</p>
+          <h3>Turning repeatable onboarding tasks into agentic workflows</h3>
+          <p>I developed TypeScript-based workflows using LLM capabilities and Form.io to support self-service client onboarding and dynamic form generation.</p>
+          <p>Working with AI-assisted test scenario generation also helped surface gaps in requirements and design earlier, instead of depending only on downstream testing.</p>
+          <p class="case-result"><b>Focus:</b> workflow automation, reduced manual intervention, and better functional and regression coverage.</p>
+          <ul class="tags"><li>TypeScript</li><li>LLM workflows</li><li>Form.io</li></ul>
+        </article>
+        <article class="case-card">
+          <p class="case-context">Visa · Automation platform engineering</p>
+          <h3>Building frameworks that cover more than the UI</h3>
+          <p>I architected an end-to-end framework with WebdriverIO and Supertest to bring browser workflows, APIs and batch processing into a common automation effort.</p>
+          <p>I subsequently led legacy Selenium automation modernisation to Playwright, using AI-assisted tooling and MCP-based test agents. I also developed a Gatling framework for earlier performance validation.</p>
+          <p class="case-result"><b>Focus:</b> maintainable automation, broader coverage and continuous feedback through Jenkins.</p>
+          <ul class="tags"><li>Playwright</li><li>WebdriverIO</li><li>Supertest</li><li>Gatling</li></ul>
+        </article>
+        <article class="case-card case-highlight">
+          <p class="case-context">Allstate · API automation</p>
+          <div class="case-stat"><strong>60%</strong><span>reduction in test execution time</span></div>
+          <h3>Faster service-level feedback</h3>
+          <p>I built a lightweight BDD API framework with Java, Cucumber and Rest Assured to make service validation easier to automate and repeat. I also extended REST/SOAP service-orchestration tests using Postman and SoapUI.</p>
+          <p class="case-result"><b>Outcome:</b> 70% increase in service-level coverage alongside the reported reduction in execution time.</p>
+          <ul class="tags"><li>Java</li><li>Rest Assured</li><li>BDD</li><li>REST / SOAP</li></ul>
+        </article>
+        <article class="case-card wide-case">
+          <div><p class="case-context">Allstate · Legacy modernisation &amp; data quality</p><h3>Checking data consistency during service replacement</h3></div>
+          <div><p>Replacing a legacy service introduces a risk that a new interface may behave differently or return inconsistent data. I developed a comparison solution that validated pre-production database data against replacement web services and generated detailed comparison reports using Allure.</p><p class="case-result"><b>Focus:</b> integration correctness, data-level validation and actionable reporting during modernisation.</p><ul class="tags"><li>Database validation</li><li>Web services</li><li>Allure</li></ul></div>
+        </article>
       </div>
-      <div class="experience-list">
-        <article class="bento-card experience-card current-role">
-          <div class="experience-head">
-            <div class="experience-company"><h3>Senior Software Test Engineer</h3><p class="company-name">Visa Inc.</p></div>
-            <span class="role-period">OCT 2022 — PRESENT</span>
-          </div>
-          <p class="role-summary">At Visa, my work spans AI-assisted quality engineering, automation framework development, and release readiness across payments and enterprise platforms.</p>
-          <ul class="role-highlights">
-            <li>Developed a Zephyr and Jira MCP server with 15+ functions for test discovery, case and cycle setup, execution updates, reporting, and traceability; used LLMs for test drafting, debugging, and automation optimization.</li>
-            <li>Built LangChain onboarding workflows and a TypeScript Workbench MCP integration for Form.io schema generation and lifecycle operations.</li>
-            <li>Applied AI-assisted test generation in shift-left quality work to surface requirement and design gaps early and expand functional and regression coverage.</li>
-            <li>Architected modular Java 17 API automation across five HTTP methods, eight API data domains, and six QA or certification environments, with YAML configuration and Docker-based execution.</li>
-            <li>Expanded Playwright coverage to 55 Workbench regression tests for profile, schema, search, filtering, validation, and lifecycle workflows; led modernization from legacy Selenium automation to Playwright and published execution evidence through Jenkins and Allure.</li>
-            <li>Supported functional and security quality sign-off across 23+ documented releases (2022–2024); authored a Java 17 and Spring 6 migration test strategy covering compatibility, regression, security, and performance.</li>
-            <li>Partnered with engineering, DevSecOps, cybersecurity, and certification teams on scan evidence, penetration testing, pipeline recovery, environment issues, and release risk communication.</li>
-          </ul>
-          <div class="tag-row"><span>Playwright</span><span>MCP</span><span>LangChain</span><span>WebdriverIO</span><span>Gatling</span></div>
-        </article>
+      <p class="section-note">These are summaries of my professional contributions. Proprietary code, client information and internal implementation details are not included.</p>
+    </section>
 
-        <article class="bento-card experience-card allstate-card">
-          <div class="allstate-progression" role="group" aria-label="Career progression at Allstate India">
-            <section class="allstate-role">
-              <div class="experience-head">
-                <div class="experience-company">
-                  <h3>Senior Consultant — SDET</h3>
-                  <p class="company-name">Allstate India</p>
-                </div>
-                <span class="role-period">JAN 2022 — OCT 2022</span>
-              </div>
-              <ul class="role-highlights">
-                <li>Built a lightweight Cucumber and Rest Assured API framework, reducing execution time by up to 60%.</li>
-                <li>Automated SoapUI service-orchestration regression, cutting manual execution by up to 40% and increasing test coverage by 70%.</li>
-                <li>Created a database-to-service comparison utility for legacy replacements with detailed Allure reports; integrated automation with Jenkins CI/CD and Git version control.</li>
-                <li>Handled requirements and priority debugging across parallel applications, and coached new hires.</li>
-              </ul>
-            </section>
-            <section class="allstate-role">
-              <div class="experience-head">
-                <div class="experience-company">
-                  <h3>Consultant — Testing</h3>
-                  <p class="company-name">Allstate India</p>
-                </div>
-                <span class="role-period">APR 2020 — DEC 2021</span>
-              </div>
-              <ul class="role-highlights">
-                <li>Tested Alliance insurance workflows for application entry and underwriting; maintained test plans and cases, and tracked defects in ALM and VersionOne.</li>
-                <li>Tested mobile web flows with Perfecto and automated 500+ functional and regression cases using Java, Selenium WebDriver, and TestNG with POM, reaching about a 90% pass rate.</li>
-                <li>Performed root-cause analysis for business-critical issues, verified hotfixes, and supported monthly releases in a scaled Agile team.</li>
-              </ul>
-            </section>
-          </div>
-          <div class="tag-row"><span>Java</span><span>Cucumber</span><span>Rest Assured</span><span>SoapUI</span><span>Selenium</span><span>TestNG</span><span>Perfecto</span><span>Jenkins</span><span>Allure</span></div>
-        </article>
+    <section class="experience-section section-block" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <div class="section-header"><div><p class="eyebrow">Career journey</p><h2 id="experience-title">A decade of <em>hands-on engineering.</em></h2></div><p>My roles have progressed from functional and integration testing to framework design, cross-team delivery and AI-focused engineering.</p></div>
 
-        <article class="bento-card experience-card">
-          <div class="experience-head">
-            <div class="experience-company"><h3>Test Engineer</h3><p class="company-name">Infosys Limited</p></div>
-            <span class="role-period">SEP 2016 — APR 2020</span>
-          </div>
-          <p class="role-summary">Built my test engineering foundation in Financial Crime and Compliance (FCCT) banking applications.</p>
-          <ul class="role-highlights">
-            <li>Analyzed requirements, maintained traceability, planned tests, and wrote test cases for Financial Crime and Compliance (FCCT) banking applications; performed manual, integration, end-to-end, and regression testing.</li>
-            <li>Built One-Touch Java and Selenium WebDriver regression automation for 100+ scenarios, achieving at least 40% automation coverage.</li>
-            <li>Used UFT/QTP and managed defects through ALM, Jira, and VersionOne across testing activities.</li>
-            <li>Initiated portfolio SLA-compliance checks and developed Excel VBA tools to process, categorize, and report test data.</li>
-          </ul>
-          <div class="tag-row"><span>Java</span><span>Selenium</span><span>FCCT</span><span>UFT/QTP</span><span>ALM</span><span>Jira</span><span>VersionOne</span><span>Excel VBA</span></div>
-        </article>
+        <div class="career-list">
+          <article class="career-entry">
+            <div class="career-sidebar">
+              <p class="career-date"><span class="current-dot"></span>Oct 2022 – Present</p>
+              <h3>Visa Inc.</h3><p class="role">Senior Software Test Engineer / SDET</p>
+              <p class="career-domain">Payments · Enterprise platforms · AI developer tooling</p>
+            </div>
+            <div class="career-main">
+              <p class="career-summary">My work spans the quality lifecycle, from design and feature validation to the development of test infrastructure and AI-enabled engineering capabilities. This has given me opportunities to contribute as a builder as well as a tester.</p>
+              <div class="contributions">
+                <div><h4>LLM evaluation and AI safety</h4><p>Working on a DeepEval evaluation framework across its development, hosting and stability. Tested RAG-based applications and chatbots for retrieval and response quality, guardrails and jailbreak scenarios. My current work also involves runtime safeguards for enterprise AI tooling.</p></div>
+                <div><h4>MCP and agentic automation</h4><p>Designed a Jira/Zephyr MCP server integration with 15+ supported automation functions. Developed TypeScript-based LLM workflows for onboarding and form generation, and applied AI-assisted test generation to identify gaps earlier in development.</p></div>
+                <div><h4>Framework architecture and modernisation</h4><p>Built WebdriverIO and Supertest infrastructure from scratch to cover UI, API and batch workflows. Led a Selenium-to-Playwright migration with AI-assisted tools, with a focus on improving maintainability and automation capabilities.</p></div>
+                <div><h4>Performance and release engineering</h4><p>Implemented a Gatling-based framework to move performance validation earlier in the lifecycle. Integrated automated checks with Jenkins and collaborated with DevOps and release teams through QA, pre-production and production deployments.</p></div>
+                <div><h4>End-to-end quality ownership</h4><p>Reviewed functional requirements, validated features, triaged defects and investigated issues with developers. Worked with security and engineering teams on assessments, troubleshooting and release validation.</p></div>
+              </div>
+              <a class="inline-link" href="#work">See selected Visa work <span aria-hidden="true">↑</span></a>
+            </div>
+          </article>
+
+          <article class="career-entry">
+            <div class="career-sidebar">
+              <p class="career-date">Apr 2020 – Oct 2022</p>
+              <h3>Allstate Solutions</h3><p class="role">Consultant – Testing → Senior Consultant – SDET</p>
+              <p class="career-domain">Insurance · Application entry · Underwriting · Enterprise services</p>
+              <p class="progression">Consultant: Apr 2020 – Dec 2021<br>Senior Consultant: Jan 2022 – Oct 2022</p>
+            </div>
+            <div class="career-main">
+              <p class="career-summary">I deepened my experience in insurance applications, service integration and regression automation. After progressing to Senior Consultant, I took on broader technical responsibilities across API frameworks, multiple applications, release validation and mentoring.</p>
+              <div class="contributions">
+                <div><h4>Insurance workflows and functional quality</h4><p>Validated application entry and underwriting flows, translated business requirements into test scenarios, and reported business-critical defects. Performed mobile web validation with Perfecto and supported monthly releases in a scaled Agile environment.</p></div>
+                <div><h4>API automation and service orchestration</h4><p>Built a lightweight BDD framework using Java, Cucumber and Rest Assured, reducing execution time by 60%. Extended REST/SOAP validation and service-level regression automation using Postman and SoapUI, increasing service test coverage by 70%.</p></div>
+                <div><h4>Web regression and modernisation</h4><p>Automated 500+ scenarios with Java, Selenium, TestNG and Page Object Model, with an approximately 90% reported pass rate. Built a data comparison utility to validate replacement web services against pre-production database records and generate Allure reports.</p></div>
+                <div><h4>Continuous testing and technical leadership</h4><p>Integrated suites with Jenkins and version control, managed testing across multiple applications, performed root-cause analysis on critical production defects and supported hotfix validation. Guided new team members through knowledge transfer and automation practices.</p></div>
+              </div>
+              <div class="career-recognition"><span>Recognition</span>Standing Ovation · Star of the Month (2×) · Applause Award</div>
+            </div>
+          </article>
+
+          <article class="career-entry">
+            <div class="career-sidebar">
+              <p class="career-date">Sep 2016 – Apr 2020</p>
+              <h3>Infosys Limited</h3><p class="role">Test Engineer</p>
+              <p class="career-domain">Banking · Financial crime &amp; compliance</p>
+            </div>
+            <div class="career-main">
+              <p class="career-summary">My foundation in software quality began with complex enterprise banking systems, where understanding business rules, test data and integration points was as important as writing automation.</p>
+              <div class="contributions">
+                <div><h4>Requirements and end-to-end validation</h4><p>Analysed and maintained test requirements for financial crime and compliance applications. Designed test plans and scenarios and executed functional, integration, exploratory, end-to-end and regression testing.</p></div>
+                <div><h4>Regression automation</h4><p>Developed Java/Selenium WebDriver regression scripts for 100+ scenarios, achieving approximately 40% automation coverage. Used UFT/QTP and enterprise test-management tools including ALM, Jira and VersionOne.</p></div>
+                <div><h4>Process improvement and SLA tracking</h4><p>Took ownership of a portfolio automation initiative focused on project SLA compliance. Built Excel VBA utilities to handle and categorise test data and simplify reporting.</p></div>
+              </div>
+              <div class="career-recognition"><span>Recognition</span>Insta Award (3×)</div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="content-section" id="credentials" aria-labelledby="credentials-title">
-      <div class="section-heading">
-        <div><p class="section-index">04 <span>//</span> CREDENTIALS</p><h2 id="credentials-title">Education & recognition.</h2></div>
+    <section class="wrap section-block" id="expertise" aria-labelledby="expertise-title">
+      <div class="section-header"><div><p class="eyebrow">Areas of expertise</p><h2 id="expertise-title">What I bring <em>to a team.</em></h2></div><p>Tools matter, but the real skill is deciding what to validate, how to design the automation and what the evidence actually tells us.</p></div>
+      <div class="expertise-grid">
+        <article class="expertise-card"><h3>Automation architecture</h3><p>Building test frameworks from scratch, modernising older suites, designing reusable automation and connecting checks to the delivery lifecycle.</p><ul class="tags"><li>Playwright</li><li>WebdriverIO</li><li>Selenium</li><li>TestNG</li><li>Cucumber</li></ul></article>
+        <article class="expertise-card"><h3>AI &amp; agentic quality</h3><p>Hands-on work with MCP integrations, agentic workflows, repeatable LLM evaluations, RAG and chatbot testing, guardrail validation and jailbreak scenarios.</p><ul class="tags"><li>DeepEval</li><li>MCP</li><li>LangChain</li><li>Prompt engineering</li><li>RAG</li></ul></article>
+        <article class="expertise-card"><h3>API, integration &amp; data</h3><p>Validating service behaviour beyond the UI, testing orchestration flows, checking database consistency and building fast API regression suites.</p><ul class="tags"><li>Rest Assured</li><li>Supertest</li><li>Postman</li><li>SoapUI</li><li>SQL / MySQL</li></ul></article>
+        <article class="expertise-card"><h3>Test strategy &amp; investigation</h3><p>Understanding requirements, identifying risks, designing meaningful test coverage, exploratory testing, defect triage and root-cause analysis.</p><ul class="tags"><li>Functional</li><li>E2E</li><li>Exploratory</li><li>Regression</li><li>Accessibility</li></ul></article>
+        <article class="expertise-card"><h3>Continuous delivery &amp; performance</h3><p>Integrating automation into CI, supporting release validation and using performance checks and reporting to find issues earlier.</p><ul class="tags"><li>Jenkins</li><li>Gatling</li><li>Docker</li><li>Kubernetes</li><li>Allure</li><li>Git</li></ul></article>
+        <article class="expertise-card"><h3>Programming &amp; collaboration</h3><p>Writing and maintaining engineering utilities and frameworks, working across teams, supporting knowledge sharing and guiding colleagues through technical problems.</p><ul class="tags"><li>Java</li><li>TypeScript</li><li>JavaScript</li><li>Bash</li><li>Agile / Scrum</li></ul></article>
       </div>
-      <div class="bento-grid credentials-grid">
-        <article class="bento-card credential-card education-card">
-          <span class="card-label">EDUCATION</span>
-          <h3>Bachelor of Computer Applications</h3>
-          <p>University of Mysore · 2013–2016</p>
-          <strong class="credential-grade">79.23%</strong>
-        </article>
-        <article class="bento-card credential-card certification-card">
-          <span class="card-label">CERTIFICATIONS</span>
-          <ul class="compact-list">
-            <li>Cloud Computing Core · IBM / edX</li>
-            <li>Testing Technologies Basics · Infosys</li>
-            <li>Infosys Certified Selenium Advanced Tester</li>
-            <li>Infosys Certified Global Agile Tester</li>
-            <li>Infosys Certified Global Java Tester</li>
-          </ul>
-        </article>
-        <article class="bento-card credential-card awards-card">
-          <span class="card-label">RECOGNITION</span>
-          <ul class="award-list">
-            <li><span>Standing Ovation</span><small>Allstate</small></li>
-            <li><span>Star of the Month ×2</span><small>Allstate</small></li>
-            <li><span>Applause Award</span><small>Allstate</small></li>
-            <li><span>Insta Award ×3</span><small>Infosys</small></li>
-          </ul>
-        </article>
-      </div>
-      <p class="language-line"><span>LANGUAGES</span> English · Kannada · Hindi</p>
     </section>
 
-    <section class="contact-section bento-card" id="contact" aria-labelledby="contact-title">
-      <div>
-        <p class="section-index">05 <span>//</span> CONTACT</p>
-        <h2 id="contact-title">Let’s improve software quality with automation and AI.</h2>
-        <p class="contact-note">For recruiter and professional inquiries, reach out directly.</p>
+    <section class="about-section section-block" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div><p class="eyebrow">A little about me</p><h2 id="about-title">Curious about how <em>things work.</em></h2><p class="bio-intro">I'm a quality engineer who enjoys building things as much as breaking them.</p><p>I started with functional testing in financial services, learned how to automate complex systems and gradually moved toward owning the tools and frameworks behind quality. I'm most drawn to problems that sit between software development, testing and infrastructure.</p><p>As AI becomes part of everyday engineering, I'm particularly interested in evaluating agent behaviour, making tool use safer and building workflows that are genuinely helpful rather than just novel.</p></div>
+        <aside class="about-aside">
+          <h3>Beyond my day job</h3>
+          <p>I'm interested in applied AI, developer experience, and thoughtfully designed software. I also enjoy photography, travel, strength training and discovering new music.</p>
+          <div class="personal-interests"><span>Applied AI</span><span>Product design</span><span>Photography</span><span>Travel</span><span>Fitness</span><span>Music</span></div>
+          <div class="language-note"><span class="eyebrow">Languages</span><p>English · Kannada · Hindi</p></div>
+        </aside>
       </div>
-      <div class="contact-links">
-        <a href="mailto:megharajmogaveer@gmail.com">megharajmogaveer@gmail.com</a>
-        <a href="tel:+919731271267">+91 97312 71267</a>
-        <a href="https://www.linkedin.com/in/megharajgm/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
+      <div class="wrap background-grid">
+        <article><h3>Education</h3><b>Bachelor of Computer Applications</b><p>University of Mysore · 2013–2016</p></article>
+        <article><h3>Certifications</h3><ul><li>Cloud Computing Core — IBM / edX</li><li>Infosys Certified Selenium Advanced Tester</li><li>Infosys Certified Global Agile Tester</li><li>Infosys Certified Global Java Tester</li><li>Testing Technologies Basics — Infosys</li></ul></article>
+        <article><h3>Recognition</h3><ul><li>Standing Ovation — Allstate</li><li>Star of the Month (2×) — Allstate</li><li>Applause Award — Allstate</li><li>Insta Award (3×) — Infosys</li></ul></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <div><p class="eyebrow">Get in touch</p><h2 id="contact-title">Let's talk <em>good engineering.</em></h2><p>I'm interested in meaningful conversations about quality engineering, automation platforms, developer tooling and applied AI quality.</p></div>
+        <div class="contact-links"><a class="button light" href="mailto:megharajmogaveer@gmail.com">Email me <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/megharajgm" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="assets/MegharajGMogaveer.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF) <span aria-hidden="true">↗</span></a><a href="https://github.com/meghxraj" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
       </div>
     </section>
   </main>
+  <footer class="site-footer wrap"><span>© <span id="year">2026</span> Megharaj G Mogaveer</span><a href="#top">Back to top ↑</a></footer>
+<script>
+(() => {
+  const root = document.documentElement;
+  const themeButton = document.querySelector('.theme-toggle');
+  const menuButton = document.querySelector('.menu-toggle');
+  const mobileNav = document.querySelector('.mobile-nav');
+  const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
+  let dark = systemDark.matches;
+  try {
+    const saved = localStorage.getItem('mg-theme');
+    if (saved === 'light' || saved === 'dark') dark = saved === 'dark';
+  } catch {}
+  function applyTheme() {
+    root.dataset.theme = dark ? 'dark' : 'light';
+    themeButton?.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
+    themeButton?.setAttribute('aria-pressed', String(dark));
+    const icon = themeButton?.querySelector('.theme-icon');
+    if (icon) icon.textContent = dark ? '☼' : '◐';
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#17211c' : '#f4f3ed');
+  }
+  applyTheme();
+  themeButton?.addEventListener('click', () => {
+    dark = !dark; applyTheme();
+    try { localStorage.setItem('mg-theme', dark ? 'dark' : 'light'); } catch {}
+  });
+  function setMenu(open) {
+    if (!menuButton || !mobileNav) return;
+    menuButton.setAttribute('aria-expanded', String(open));
+    menuButton.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+    mobileNav.hidden = !open;
+  }
+  menuButton?.addEventListener('click', () => setMenu(menuButton.getAttribute('aria-expanded') !== 'true'));
+  mobileNav?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menuButton?.getAttribute('aria-expanded') === 'true') {
+      setMenu(false); menuButton.focus();
+    }
+  });
+  window.matchMedia('(min-width: 761px)').addEventListener('change', event => { if (event.matches) setMenu(false); });
+  const year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+})();
 
-  <footer class="site-footer page-shell">
-    <span>© 2026 Megharaj G Mogaveer</span>
-    <span>Quality engineering · Bengaluru, India</span>
-    <a href="#top">Back to top ↑</a>
-  </footer>
-
-  <script>
-    (() => {
-      const root = document.documentElement;
-      const themeButton = document.getElementById("theme-toggle");
-      const themeSymbol = themeButton.querySelector(".theme-symbol");
-      const themeColorMeta = document.querySelector('meta[name="theme-color"]');
-      const menuButton = document.getElementById("menu-toggle");
-      const primaryNavigation = document.getElementById("primary-navigation");
-      const navShell = document.querySelector(".nav-shell");
-
-      const setMenuOpen = (open) => {
-        navShell.classList.toggle("menu-open", open);
-        menuButton.setAttribute("aria-expanded", String(open));
-        menuButton.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
-      };
-
-      menuButton.addEventListener("click", () => {
-        setMenuOpen(menuButton.getAttribute("aria-expanded") !== "true");
-      });
-      primaryNavigation.querySelectorAll("a").forEach((link) => {
-        link.addEventListener("click", () => setMenuOpen(false));
-      });
-      document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape") setMenuOpen(false);
-      });
-
-      const setTheme = (theme) => {
-        root.dataset.theme = theme;
-        const light = theme === "light";
-        themeButton.setAttribute("aria-pressed", String(light));
-        themeButton.setAttribute("aria-label", `Switch to ${light ? "dark" : "light"} theme`);
-        themeSymbol.textContent = light ? "☾" : "☼";
-        themeColorMeta.content = light ? "#f8fafc" : "#080b1d";
-        try { localStorage.setItem("portfolio-theme", theme); } catch (_) {}
-        updateCanvasColors();
-        drawContours(0, false);
-      };
-
-      themeButton.addEventListener("click", () => {
-        setTheme(root.dataset.theme === "light" ? "dark" : "light");
-      });
-
-      const canvas = document.getElementById("topo-canvas");
-      const ctx = canvas.getContext("2d", { alpha: true });
-      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      let width = 0;
-      let height = 0;
-      let scale = 1;
-      let time = 0;
-      let lastFrame = 0;
-      let animationId = 0;
-      const pointer = { x: 0, y: 0, targetX: 0, targetY: 0, speed: 0 };
-      let contourRGB = "56, 189, 248";
-      let secondaryRGB = "99, 102, 241";
-      let contourLineAlpha = 0.07;
-      let contourLineMajorExtra = 0.06;
-      let contourCrosshairAlpha = 0.45;
-      let contourHaloAlpha = 0.12;
-      let contourHaloSecondaryAlpha = 0.04;
-
-      function updateCanvasColors() {
-        const styles = getComputedStyle(root);
-        contourRGB = styles.getPropertyValue("--contour-rgb").trim() || "56, 189, 248";
-        secondaryRGB = styles.getPropertyValue("--contour-secondary-rgb").trim() || "99, 102, 241";
-        const readAlpha = (property, fallback) => {
-          const value = Number.parseFloat(styles.getPropertyValue(property));
-          return Number.isFinite(value) ? value : fallback;
-        };
-        contourLineAlpha = readAlpha("--contour-line-alpha", 0.07);
-        contourLineMajorExtra = readAlpha("--contour-line-major-extra", 0.06);
-        contourCrosshairAlpha = readAlpha("--contour-crosshair-alpha", 0.45);
-        contourHaloAlpha = readAlpha("--contour-halo-alpha", 0.12);
-        contourHaloSecondaryAlpha = readAlpha("--contour-halo-secondary-alpha", 0.04);
-      }
-
-      function resizeCanvas() {
-        width = window.innerWidth;
-        height = window.innerHeight;
-        scale = Math.min(window.devicePixelRatio || 1, 1.5);
-        canvas.width = Math.round(width * scale);
-        canvas.height = Math.round(height * scale);
-        ctx.setTransform(scale, 0, 0, scale, 0, 0);
-        if (!pointer.x && !pointer.y) {
-          pointer.x = pointer.targetX = width * 0.5;
-          pointer.y = pointer.targetY = height * 0.35;
-        }
-        drawContours(0, false);
-      }
-
-      function drawContours(now, advance) {
-        if (!ctx) return;
-        if (advance && !reducedMotion) {
-          const dx = pointer.targetX - pointer.x;
-          const dy = pointer.targetY - pointer.y;
-          pointer.speed = Math.min(99.9, Math.hypot(dx, dy) * 0.12);
-          pointer.x += dx * 0.12;
-          pointer.y += dy * 0.12;
-          time += 0.014;
-        }
-
-        ctx.clearRect(0, 0, width, height);
-        const lineCount = 16;
-        const stepX = 28;
-        for (let i = 0; i < lineCount; i++) {
-          const baseY = (height / (lineCount - 1)) * i;
-          ctx.beginPath();
-          for (let x = 0; x <= width + stepX; x += stepX) {
-            const distance = Math.hypot(x - pointer.x, baseY - pointer.y);
-            const influence = reducedMotion ? 0 : Math.max(0, 1 - distance / 320);
-            const wave = Math.sin(x * 0.0035 + time + i * 0.45) * 22
-              + Math.cos(x * 0.008 - time * 0.8 + i) * 12;
-            const cursorPush = influence * influence * Math.sin(distance * 0.03 - time * 3) * (38 + pointer.speed * 0.6);
-            const y = baseY + wave + cursorPush;
-            if (x === 0) ctx.moveTo(x, y);
-            else ctx.lineTo(x, y);
-          }
-          const alpha = contourLineAlpha + (i % 3 === 0 ? contourLineMajorExtra : 0);
-          ctx.strokeStyle = `rgba(${contourRGB}, ${alpha})`;
-          ctx.lineWidth = i % 4 === 0 ? 1.4 : 0.85;
-          ctx.stroke();
-        }
-
-        if (!reducedMotion) {
-          const spacing = 90;
-          for (let x = spacing; x < width; x += spacing) {
-            for (let y = spacing; y < height; y += spacing) {
-              const distance = Math.hypot(x - pointer.x, y - pointer.y);
-              if (distance < 280) {
-                const alpha = (1 - distance / 280) * contourCrosshairAlpha;
-                const shiftX = ((x - pointer.x) / 280) * 10;
-                const shiftY = ((y - pointer.y) / 280) * 10;
-                ctx.strokeStyle = `rgba(${contourRGB}, ${alpha})`;
-                ctx.lineWidth = 1;
-                ctx.beginPath();
-                ctx.moveTo(x + shiftX - 4, y + shiftY);
-                ctx.lineTo(x + shiftX + 4, y + shiftY);
-                ctx.moveTo(x + shiftX, y + shiftY - 4);
-                ctx.lineTo(x + shiftX, y + shiftY + 4);
-                ctx.stroke();
-              }
-            }
-          }
-          const halo = ctx.createRadialGradient(pointer.x, pointer.y, 5, pointer.x, pointer.y, 260);
-          halo.addColorStop(0, `rgba(${contourRGB}, ${contourHaloAlpha})`);
-          halo.addColorStop(0.5, `rgba(${secondaryRGB}, ${contourHaloSecondaryAlpha})`);
-          halo.addColorStop(1, "transparent");
-          ctx.fillStyle = halo;
-          ctx.fillRect(0, 0, width, height);
-        }
-      }
-
-      function animate(now) {
-        if (document.hidden) return;
-        if (now - lastFrame >= 32) {
-          lastFrame = now;
-          drawContours(now, true);
-        }
-        if (!reducedMotion) animationId = requestAnimationFrame(animate);
-      }
-
-      window.addEventListener("resize", resizeCanvas, { passive: true });
-      window.addEventListener("pointermove", (event) => {
-        if (event.pointerType !== "touch") {
-          pointer.targetX = event.clientX;
-          pointer.targetY = event.clientY;
-          if (reducedMotion) drawContours(0, false);
-        }
-      }, { passive: true });
-      document.addEventListener("visibilitychange", () => {
-        if (document.hidden) cancelAnimationFrame(animationId);
-        else if (!reducedMotion) animationId = requestAnimationFrame(animate);
-      });
-
-      if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
-        document.querySelectorAll(".bento-card").forEach((card) => {
-          card.addEventListener("pointermove", (event) => {
-            const bounds = card.getBoundingClientRect();
-            card.style.setProperty("--pointer-x", `${event.clientX - bounds.left}px`);
-            card.style.setProperty("--pointer-y", `${event.clientY - bounds.top}px`);
-          });
-        });
-      }
-
-      updateCanvasColors();
-      resizeCanvas();
-      setTheme(root.dataset.theme === "light" ? "light" : "dark");
-      if (!reducedMotion) animationId = requestAnimationFrame(animate);
-    })();
-  </script>
+</script>
 </body>
 </html>
